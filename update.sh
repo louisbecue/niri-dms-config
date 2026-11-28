@@ -5,7 +5,6 @@ repo_dir="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 config_dir="${XDG_CONFIG_HOME:-$HOME/.config}"
 
 config_paths=(
-    "alacritty"
     "dms"
     "fuzzel"
     "ghostty"
@@ -13,6 +12,7 @@ config_paths=(
     "gtk-4.0"
     "niri/config.kdl"
     "niri/dms"
+    "dfiles"
 )
 
 for path in "${config_paths[@]}"; do

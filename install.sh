@@ -13,6 +13,7 @@ config_paths=(
     "gtk-4.0"
     "niri/config.kdl"
     "niri/dms"
+    "dfiles"
 )
 
 for path in "${config_paths[@]}"; do
