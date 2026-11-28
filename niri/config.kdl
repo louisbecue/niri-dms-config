@@ -350,7 +350,7 @@ window-rule {
 binds {
      // --- Applications ---
     Mod+O repeat=false { toggle-overview; }
-    Mod+Q repeat=false { close-window; }
+    Mod+Q repeat=false { spawn-sh "exec \"$HOME/.config/niri/kill-focused-window.sh\""; }
     Mod+Return { spawn "ghostty"; }
     Mod+Shift+Slash { show-hotkey-overlay; }
     Mod+T { spawn "alacritty"; }
@@ -398,7 +398,7 @@ binds {
     Mod+8 { focus-workspace 8; }
     Mod+9 { focus-workspace 9; }
     Mod+F { maximize-column; }
-    Mod+Shift+F { fullscreen-window; }
+    Mod+Shift+F { maximize-window-to-edges; }
 
 
     Print { screenshot; }
