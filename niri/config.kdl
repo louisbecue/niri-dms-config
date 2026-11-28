@@ -161,7 +161,7 @@ layout {
         // off
 
         // How many logical pixels the ring extends out from the windows.
-        width 4
+        width 2
 
         // Colors can be set in a variety of ways:
         // - CSS named colors: "red"
@@ -169,7 +169,7 @@ layout {
         // - CSS-like notation: "rgb(255, 127, 0)", rgba(), hsl() and a few others.
 
         // Color of the ring on the active monitor.
-        active-color "#7fc8ff"
+        active-color "#808080"
 
         // Color of the ring on inactive monitors.
         //
@@ -341,9 +341,8 @@ window-rule {
     // block-out-from "screencast"
 }
 
-// Example: enable rounded corners for all windows.
-// (This example rule is commented out with a "/-" in front.)
-/-window-rule {
+// Arrondit les fenêtres et découpe leur contenu pour suivre le contour.
+window-rule {
     geometry-corner-radius 12
     clip-to-geometry true
 }
@@ -398,7 +397,8 @@ binds {
     Mod+7 { focus-workspace 7; }
     Mod+8 { focus-workspace 8; }
     Mod+9 { focus-workspace 9; }
-    Mod+F { maximize-window-to-edges; }
+    Mod+F { maximize-column; }
+    Mod+Shift+F { fullscreen-window; }
 
 
     Print { screenshot; }

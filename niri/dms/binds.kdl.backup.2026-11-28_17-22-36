@@ -1,0 +1,6 @@
+binds {
+    Mod+T hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
+    Mod+Shift+R { spawn "niri" "msg" "action" "load-config-file"; }
+    Mod+Ctrl+Shift+Page_Down { move-window-to-workspace-down; }
+    Mod+Ctrl+Shift+Page_Up { move-window-to-workspace-up; }
+}
